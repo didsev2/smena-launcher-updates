@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "0.16.2",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.16.2.apk",
-  "notes": "Системный стол без заголовка и даты. В галерее поиск по папкам, исключение папки скрывает и вложенные; аудиокниги и книги скрыты сразу"
+  "versionCode": 31,
+  "versionName": "0.16.3",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.16.3.apk",
+  "notes": "Иконки, которые меняются каждый день, больше не пропадают со стола. Ярлык сайта из любого браузера: Поделиться → «На рабочий стол». Время разговоров по телефону не считается экранным временем"
 }
