@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "0.17.1",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.17.1.apk",
-  "notes": "Быстрая очистка: кнопка рядом с цифрами занятой памяти; теперь чистит и кэши приложений в общей памяти (Android/media и папки cache/temp), и корзину галереи старше недели"
+  "versionCode": 39,
+  "versionName": "0.18",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.18.apk",
+  "notes": "Глубокая очистка: после быстрой очистки можно одной кнопкой очистить кэш всех приложений (через спецвозможности)"
 }
