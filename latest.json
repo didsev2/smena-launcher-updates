@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "0.16.5",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.16.5.apk",
-  "notes": "Убран виджет «Видео». В плеере видео корзина рядом с перемоткой. Экранное время не учитывает фон и приложения, просто держащие экран включённым"
+  "versionCode": 34,
+  "versionName": "0.16.6",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.16.6.apk",
+  "notes": "Меню по долгому нажатию — карточка по центру экрана, выезжает слева"
 }
