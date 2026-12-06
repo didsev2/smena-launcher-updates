@@ -1,6 +1,6 @@
 {
-  "versionCode": 57,
-  "versionName": "0.21.12",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.21.12.apk",
-  "notes": "Исправлены невидимые иконки после переноса полки; в «Тематических столах» — «Отчёт о раскладке»"
+  "versionCode": 58,
+  "versionName": "0.21.13",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.21.13.apk",
+  "notes": "Исправлено: нижний ряд главного стола снова доступен, иконки полок ниже шестого ряда снова видны"
 }
