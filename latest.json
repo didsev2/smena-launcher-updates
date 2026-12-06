@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "0.18.2",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.18.2.apk",
-  "notes": "Окно очистки помещается на экран, текст по центру"
+  "versionCode": 42,
+  "versionName": "0.19",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.19.apk",
+  "notes": "Диспетчер файлов (Скачанное, Хранилище, SD; копирование, перенос, корзина, ZIP, поиск, избранные папки) и контакты на системном столе: нажатие — звонок, долгое — СМС и мессенджеры"
 }
