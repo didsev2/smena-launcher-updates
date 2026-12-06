@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "0.18",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.18.apk",
-  "notes": "Глубокая очистка: после быстрой очистки можно одной кнопкой очистить кэш всех приложений (через спецвозможности)"
+  "versionCode": 40,
+  "versionName": "0.18.1",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.18.1.apk",
+  "notes": "Корзина в плеере видео срабатывает с первого нажатия; быстрые повторные нажатия больше не удаляют следующее видео"
 }
