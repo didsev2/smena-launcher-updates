@@ -1,6 +1,6 @@
 {
-  "versionCode": 56,
-  "versionName": "0.21.11",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.21.11.apk",
-  "notes": "Полки с иконками за краем экрана сами переезжают на следующий стол; перенос полки проверяет реальную высоту; убраны цифры-счётчики в полках"
+  "versionCode": 57,
+  "versionName": "0.21.12",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.21.12.apk",
+  "notes": "Исправлены невидимые иконки после переноса полки; в «Тематических столах» — «Отчёт о раскладке»"
 }
