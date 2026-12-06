@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "0.20",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.20.apk",
-  "notes": "Тематические столы: ряды «Шопинг», «Банки», «Доставка» и др. с заголовками, свои категории, шаг в мастере и «Пересобрать» в настройках"
+  "versionCode": 44,
+  "versionName": "0.20.1",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.20.1.apk",
+  "notes": "Крупные значки у плиток «Файлы» и «Галерея», меню ⋮ у каждого файла, окно «Архив готов» с кнопкой «Поделиться», контакты без фото — чёрные плитки с инициалами"
 }
