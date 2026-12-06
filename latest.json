@@ -1,6 +1,6 @@
 {
-  "versionCode": 51,
-  "versionName": "0.21.6",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.21.6.apk",
-  "notes": "Пересборка тематических столов: начинается со второго стола, каждый стол заполняется до низа, темы идут по сумме запусков их приложений"
+  "versionCode": 52,
+  "versionName": "0.21.7",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.21.7.apk",
+  "notes": "Полки подстраиваются под содержимое (пустые строки исчезают); нижний ряд главного стола больше не пропадает, когда виджет становится выше; перенос полок на стол с местом снова работает"
 }
