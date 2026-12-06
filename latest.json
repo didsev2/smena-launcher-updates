@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "0.17",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.17.apk",
-  "notes": "Кнопка «Быстрая очистка» в виджете памяти: безопасно удаляет миниатюры, временные файлы, журналы, APK уже установленных приложений и пустые папки — с анимацией и итогом"
+  "versionCode": 38,
+  "versionName": "0.17.1",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.17.1.apk",
+  "notes": "Быстрая очистка: кнопка рядом с цифрами занятой памяти; теперь чистит и кэши приложений в общей памяти (Android/media и папки cache/temp), и корзину галереи старше недели"
 }
