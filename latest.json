@@ -1,6 +1,6 @@
 {
-  "versionCode": 52,
-  "versionName": "0.21.7",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.21.7.apk",
-  "notes": "Полки подстраиваются под содержимое (пустые строки исчезают); нижний ряд главного стола больше не пропадает, когда виджет становится выше; перенос полок на стол с местом снова работает"
+  "versionCode": 53,
+  "versionName": "0.21.8",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.21.8.apk",
+  "notes": "Исправлено: пустые на вид полки (иконки были невидимыми); нижний ряд главного стола снова доступен"
 }
