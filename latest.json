@@ -1,6 +1,6 @@
 {
-  "versionCode": 53,
-  "versionName": "0.21.8",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.21.8.apk",
-  "notes": "Исправлено: пустые на вид полки (иконки были невидимыми); нижний ряд главного стола снова доступен"
+  "versionCode": 54,
+  "versionName": "0.21.9",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.21.9.apk",
+  "notes": "Карточки тематических полок больше не видны по краям соседних столов"
 }
