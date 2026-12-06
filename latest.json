@@ -1,6 +1,6 @@
 {
-  "versionCode": 42,
-  "versionName": "0.19",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.19.apk",
-  "notes": "Диспетчер файлов (Скачанное, Хранилище, SD; копирование, перенос, корзина, ZIP, поиск, избранные папки) и контакты на системном столе: нажатие — звонок, долгое — СМС и мессенджеры"
+  "versionCode": 43,
+  "versionName": "0.20",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.20.apk",
+  "notes": "Тематические столы: ряды «Шопинг», «Банки», «Доставка» и др. с заголовками, свои категории, шаг в мастере и «Пересобрать» в настройках"
 }
