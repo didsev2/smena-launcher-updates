@@ -1,6 +1,6 @@
 {
-  "versionCode": 44,
-  "versionName": "0.20.1",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.20.1.apk",
-  "notes": "Крупные значки у плиток «Файлы» и «Галерея», меню ⋮ у каждого файла, окно «Архив готов» с кнопкой «Поделиться», контакты без фото — чёрные плитки с инициалами"
+  "versionCode": 45,
+  "versionName": "0.21",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.21.apk",
+  "notes": "Тематические ряды — стеклянные полки по центру стола, неполные ряды по центру; ⋮ у каждой полки: размер иконок, переименовать; в настройках — стиль: стекло, метки, корешок"
 }
