@@ -1,6 +1,6 @@
 {
-  "versionCode": 47,
-  "versionName": "0.21.2",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.21.2.apk",
-  "notes": "Проверка обновлений сразу видит новую версию (без задержки кэша)"
+  "versionCode": 48,
+  "versionName": "0.21.3",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.21.3.apk",
+  "notes": "Тематические полки прижаты к верху, иконки слева; выравнивание «слева / по центру» — в меню ⋮ полки"
 }
