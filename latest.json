@@ -1,6 +1,6 @@
 {
-  "versionCode": 50,
-  "versionName": "0.21.5",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.21.5.apk",
-  "notes": "Исправлено: при переносе полки на соседний стол пропадали иконки; полки сами превращались в обычные ячейки"
+  "versionCode": 51,
+  "versionName": "0.21.6",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.21.6.apk",
+  "notes": "Пересборка тематических столов: начинается со второго стола, каждый стол заполняется до низа, темы идут по сумме запусков их приложений"
 }
