@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "0.16.8",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.16.8.apk",
-  "notes": "Системный стол: плитка «Галерея» на половину ширины — число фото крупно"
+  "versionCode": 37,
+  "versionName": "0.17",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.17.apk",
+  "notes": "Кнопка «Быстрая очистка» в виджете памяти: безопасно удаляет миниатюры, временные файлы, журналы, APK уже установленных приложений и пустые папки — с анимацией и итогом"
 }
