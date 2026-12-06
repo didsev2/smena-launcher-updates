@@ -1,6 +1,6 @@
 {
-  "versionCode": 46,
-  "versionName": "0.21.1",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.21.1.apk",
-  "notes": "Экранное время — внизу системного стола; порядок виджетов меняется долгим нажатием"
+  "versionCode": 47,
+  "versionName": "0.21.2",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.21.2.apk",
+  "notes": "Проверка обновлений сразу видит новую версию (без задержки кэша)"
 }
