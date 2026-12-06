@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "0.16.6",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.16.6.apk",
-  "notes": "Меню по долгому нажатию — карточка по центру экрана, выезжает слева"
+  "versionCode": 35,
+  "versionName": "0.16.7",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.16.7.apk",
+  "notes": "Панель плеера видео крупнее, корзина срабатывает с первого нажатия"
 }
