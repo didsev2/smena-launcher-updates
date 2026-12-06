@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "0.16.4",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.16.4.apk",
-  "notes": "Настройки → «Ярлыки»: все ярлыки, где стоят, показать и удалить. Зависшие ярлыки, из-за которых браузер пишет «значок уже добавлен», освобождаются"
+  "versionCode": 33,
+  "versionName": "0.16.5",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.16.5.apk",
+  "notes": "Убран виджет «Видео». В плеере видео корзина рядом с перемоткой. Экранное время не учитывает фон и приложения, просто держащие экран включённым"
 }
