@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "0.16.7",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.16.7.apk",
-  "notes": "Панель плеера видео крупнее, корзина срабатывает с первого нажатия"
+  "versionCode": 36,
+  "versionName": "0.16.8",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.16.8.apk",
+  "notes": "Системный стол: плитка «Галерея» на половину ширины — число фото крупно"
 }
