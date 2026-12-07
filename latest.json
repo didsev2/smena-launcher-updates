@@ -1,6 +1,6 @@
 {
-  "versionCode": 63,
-  "versionName": "0.22.3",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.22.3.apk",
-  "notes": "Исправлен сбой при перетаскивании иконки в полку"
+  "versionCode": 64,
+  "versionName": "0.23",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.23.apk",
+  "notes": "Тематические столы по-новому: блоки сверху (короткие встают рядом), ниже — обычные иконки; блоки перетаскиваются за заголовок, в меню стола — «Добавить блок категорий»"
 }
