@@ -1,6 +1,6 @@
 {
-  "versionCode": 59,
-  "versionName": "0.21.14",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.21.14.apk",
-  "notes": "Исправлен сбой при разблокировке"
+  "versionCode": 60,
+  "versionName": "0.22",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.22.apk",
+  "notes": "Полки: размер иконок меняет число колонок и расстояния, «Добавить приложение» в ⋮, короткие полки становятся уже; крупнее значки «Файлы» и «Галерея»; плитка «Файлы» целиком открывает «Хранилище»; контакты подстраиваются под экран; быстрее удаление в галерее"
 }
