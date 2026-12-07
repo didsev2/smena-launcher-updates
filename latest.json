@@ -1,6 +1,6 @@
 {
-  "versionCode": 62,
-  "versionName": "0.22.2",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.22.2.apk",
-  "notes": "Перетаскивание в полку: иконка входит в неё и полка растёт (без папок и без распада); контакты доходят ровно до кнопок, следующий виджет — ниже экрана; полки ближе к верху, отступы у краёв"
+  "versionCode": 63,
+  "versionName": "0.22.3",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.22.3.apk",
+  "notes": "Исправлен сбой при перетаскивании иконки в полку"
 }
