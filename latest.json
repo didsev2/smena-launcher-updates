@@ -1,6 +1,6 @@
 {
-  "versionCode": 58,
-  "versionName": "0.21.13",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.21.13.apk",
-  "notes": "Исправлено: нижний ряд главного стола снова доступен, иконки полок ниже шестого ряда снова видны"
+  "versionCode": 59,
+  "versionName": "0.21.14",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.21.14.apk",
+  "notes": "Исправлен сбой при разблокировке"
 }
