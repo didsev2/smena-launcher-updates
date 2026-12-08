@@ -1,6 +1,6 @@
 {
-  "versionCode": 69,
-  "versionName": "0.23.5",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.23.5.apk",
-  "notes": "Контакты: заголовок и ⋮ выше, меньше пустот — плитки можно сделать крупнее"
+  "versionCode": 70,
+  "versionName": "0.24",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.24.apk",
+  "notes": "Новый мастер первого запуска с подсказками-картинками; Настройки → Доступы; обои телефона больше не заменяются без спроса, прежние можно вернуть; при первой раскладке нижний ряд главного стола остаётся пустым"
 }
