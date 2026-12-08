@@ -1,6 +1,6 @@
 {
-  "versionCode": 65,
-  "versionName": "0.23.1",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.23.1.apk",
-  "notes": "Контакты в виде плиток с рамкой и именем под ними; ярлыки из «Поделиться» больше не дублируются из блоков; видео: сортировка по дате/размеру и вид списком; экранное время считается только когда приложение реально на экране"
+  "versionCode": 66,
+  "versionName": "0.23.2",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.23.2.apk",
+  "notes": "Иконку в блоке можно убрать: подержать и отпустить на месте — появится меню; экранное время сверяется со счётчиком Android; нажатие на приложение в «Экранном времени» показывает отрезки"
 }
