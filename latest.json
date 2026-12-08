@@ -1,6 +1,6 @@
 {
-  "versionCode": 66,
-  "versionName": "0.23.2",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.23.2.apk",
-  "notes": "Иконку в блоке можно убрать: подержать и отпустить на месте — появится меню; экранное время сверяется со счётчиком Android; нажатие на приложение в «Экранном времени» показывает отрезки"
+  "versionCode": 67,
+  "versionName": "0.23.3",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.23.3.apk",
+  "notes": "Шрифт подписей контактов ±; заголовок блока можно скрыть; блоки в одной строке одной высоты"
 }
