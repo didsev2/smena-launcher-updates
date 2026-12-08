@@ -1,6 +1,6 @@
 {
-  "versionCode": 73,
-  "versionName": "0.24.3",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.24.3.apk",
-  "notes": "Системный стол: исправлена настоящая причина дрожания при протягивании"
+  "versionCode": 74,
+  "versionName": "0.24.4",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.24.4.apk",
+  "notes": "Системный стол прокручивается так же, как правые столы"
 }
