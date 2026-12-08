@@ -1,6 +1,6 @@
 {
-  "versionCode": 64,
-  "versionName": "0.23",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.23.apk",
-  "notes": "Тематические столы по-новому: блоки сверху (короткие встают рядом), ниже — обычные иконки; блоки перетаскиваются за заголовок, в меню стола — «Добавить блок категорий»"
+  "versionCode": 65,
+  "versionName": "0.23.1",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.23.1.apk",
+  "notes": "Контакты в виде плиток с рамкой и именем под ними; ярлыки из «Поделиться» больше не дублируются из блоков; видео: сортировка по дате/размеру и вид списком; экранное время считается только когда приложение реально на экране"
 }
