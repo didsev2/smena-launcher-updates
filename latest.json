@@ -1,6 +1,6 @@
 {
-  "versionCode": 67,
-  "versionName": "0.23.3",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.23.3.apk",
-  "notes": "Шрифт подписей контактов ±; заголовок блока можно скрыть; блоки в одной строке одной высоты"
+  "versionCode": 68,
+  "versionName": "0.23.4",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.23.4.apk",
+  "notes": "Контакты: размер плиток меняется плавно (шаг 3%), число плиток в ряду — отдельно"
 }
