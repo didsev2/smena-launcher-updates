@@ -1,6 +1,6 @@
 {
-  "versionCode": 75,
-  "versionName": "0.24.5",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.24.5.apk",
-  "notes": "Мастер: убран вводный список доступов, видны миниатюры обоев"
+  "versionCode": 76,
+  "versionName": "0.24.6",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.24.6.apk",
+  "notes": "Галерея: при доступе ко всем файлам фото и видео удаляются без вопроса Android"
 }
