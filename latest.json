@@ -1,6 +1,6 @@
 {
-  "versionCode": 74,
-  "versionName": "0.24.4",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.24.4.apk",
-  "notes": "Системный стол прокручивается так же, как правые столы"
+  "versionCode": 75,
+  "versionName": "0.24.5",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.24.5.apk",
+  "notes": "Мастер: убран вводный список доступов, видны миниатюры обоев"
 }
