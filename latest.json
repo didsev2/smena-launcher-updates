@@ -1,6 +1,6 @@
 {
-  "versionCode": 86,
-  "versionName": "0.29.1",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.29.1.apk",
-  "notes": "Значки без фона; звук кнопок при наборе; «Часто набираете» в Избранном; настройки звонилки на всех вкладках; тема «Янтарь» по умолчанию; с рабочего стола убраны Файлы и Галерея"
+  "versionCode": 87,
+  "versionName": "0.30.0",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.30.0.apk",
+  "notes": "Запись звонков: исправлен запуск; калькулятор: лента свайпом вниз, НДС и перевод единиц и валют (включаются в меню)"
 }
