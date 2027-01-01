@@ -1,6 +1,6 @@
 {
-  "versionCode": 95,
-  "versionName": "0.37.0",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.37.0.apk",
-  "notes": "Галерея: поделиться выбранными фото и видео, выделить целый день"
+  "versionCode": 96,
+  "versionName": "0.38.0",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.38.0.apk",
+  "notes": "Фото контакта можно добавить, снять камерой, обрезать и убрать; поставить контакту фото прямо из галереи"
 }
