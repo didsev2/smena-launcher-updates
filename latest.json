@@ -1,6 +1,6 @@
 {
-  "versionCode": 88,
-  "versionName": "0.31.0",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.31.0.apk",
-  "notes": "Запись: выбор, какие звонки писать, «Не записывать» в карточке, без гудков в начале; калькулятор: вибрация кнопок"
+  "versionCode": 89,
+  "versionName": "0.32.0",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.32.0.apk",
+  "notes": "Записи звонков сжимаются в Opus, кнопка «Поделиться» в строке записи, фото в журнале и контактах, НДС и Перевод над экраном калькулятора"
 }
