@@ -1,6 +1,6 @@
 {
-  "versionCode": 101,
-  "versionName": "0.42.1",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.42.1.apk",
-  "notes": "Общие покупки: можно отключить другой телефон от списка; исправлено повторное приглашение"
+  "versionCode": 102,
+  "versionName": "0.42.2",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.42.2.apk",
+  "notes": "Общие покупки: быстрее восстанавливают связь при смене Wi-Fi на мобильный интернет, добавлена проверка связи"
 }
