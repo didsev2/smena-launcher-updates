@@ -1,6 +1,6 @@
 {
-  "versionCode": 87,
-  "versionName": "0.30.0",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.30.0.apk",
-  "notes": "Запись звонков: исправлен запуск; калькулятор: лента свайпом вниз, НДС и перевод единиц и валют (включаются в меню)"
+  "versionCode": 88,
+  "versionName": "0.31.0",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.31.0.apk",
+  "notes": "Запись: выбор, какие звонки писать, «Не записывать» в карточке, без гудков в начале; калькулятор: вибрация кнопок"
 }
