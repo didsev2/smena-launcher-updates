@@ -1,6 +1,6 @@
 {
-  "versionCode": 96,
-  "versionName": "0.38.0",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.38.0.apk",
-  "notes": "Фото контакта можно добавить, снять камерой, обрезать и убрать; поставить контакту фото прямо из галереи"
+  "versionCode": 97,
+  "versionName": "0.39.0",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.39.0.apk",
+  "notes": "Галерея: обрезать и повернуть фото; контакты: создать, удалить, заблокировать"
 }
