@@ -1,6 +1,6 @@
 {
-  "versionCode": 89,
-  "versionName": "0.32.0",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.32.0.apk",
-  "notes": "Записи звонков сжимаются в Opus, кнопка «Поделиться» в строке записи, фото в журнале и контактах, НДС и Перевод над экраном калькулятора"
+  "versionCode": 90,
+  "versionName": "0.33.0",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.33.0.apk",
+  "notes": "Свой экран звонка с большим фото (включается в настройках звонилки), блокировка номеров, записи без ответа удаляются сами"
 }
