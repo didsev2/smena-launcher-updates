@@ -1,6 +1,6 @@
 {
-  "versionCode": 84,
-  "versionName": "0.28.2",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.28.2.apk",
-  "notes": "Новое: «Звонки» с журналом, фирмами и учётом; калькулятор с шестью темами; копирование файлов с компьютера; проверка записи звонков; исправлены блоки и папки"
+  "versionCode": 85,
+  "versionName": "0.29.0",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.29.0.apk",
+  "notes": "Звонилка: четыре темы, новая клавиатура, вкладка «Контакты», «Поделиться», номер со скобками; запись звонков одной кнопкой; значки приложений лаунчера на столе; после обновления лаунчер открывается сам"
 }
