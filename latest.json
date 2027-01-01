@@ -1,6 +1,6 @@
 {
-  "versionCode": 99,
-  "versionName": "0.41.0",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.41.0.apk",
-  "notes": "Общие покупки на двоих по приглашению, история покупок в одно нажатие, вид заметок: плитка, во всю ширину, строками"
+  "versionCode": 100,
+  "versionName": "0.42.0",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.42.0.apk",
+  "notes": "Общие покупки: второй телефон находится сам по Wi-Fi и подключается одним нажатием"
 }
