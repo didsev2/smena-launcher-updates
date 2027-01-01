@@ -1,6 +1,6 @@
 {
-  "versionCode": 92,
-  "versionName": "0.35.0",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.35.0.apk",
-  "notes": "Планшет: калькулятор открывается окном, экран виджетов стоит колонками"
+  "versionCode": 93,
+  "versionName": "0.36.0",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.36.0.apk",
+  "notes": "Планшет: виджеты системного экрана можно перетаскивать долгим нажатием"
 }
