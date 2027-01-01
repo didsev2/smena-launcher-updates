@@ -1,6 +1,6 @@
 {
-  "versionCode": 97,
-  "versionName": "0.39.0",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.39.0.apk",
-  "notes": "Галерея: обрезать и повернуть фото; контакты: создать, удалить, заблокировать"
+  "versionCode": 98,
+  "versionName": "0.40.0",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.40.0.apk",
+  "notes": "Новое: Заметки со списками и напоминаниями, «Мои покупки», виджет на стол и на экран виджетов"
 }
