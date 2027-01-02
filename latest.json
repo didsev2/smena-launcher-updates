@@ -1,6 +1,6 @@
 {
-  "versionCode": 103,
-  "versionName": "0.43.0",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.43.0.apk",
-  "notes": "Проба для автоответчика: может ли телефон проиграть приветствие собеседнику"
+  "versionCode": 104,
+  "versionName": "0.44.0",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.44.0.apk",
+  "notes": "Галерея: секретная зона под отпечатком, паролем или графическим ключом; «Выбрать день» только там, где больше одного снимка"
 }
