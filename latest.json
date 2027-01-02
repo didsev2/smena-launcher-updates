@@ -1,6 +1,6 @@
 {
-  "versionCode": 102,
-  "versionName": "0.42.2",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.42.2.apk",
-  "notes": "Общие покупки: быстрее восстанавливают связь при смене Wi-Fi на мобильный интернет, добавлена проверка связи"
+  "versionCode": 103,
+  "versionName": "0.43.0",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.43.0.apk",
+  "notes": "Проба для автоответчика: может ли телефон проиграть приветствие собеседнику"
 }
