@@ -1,6 +1,6 @@
 {
-  "versionCode": 105,
-  "versionName": "0.44.1",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.44.1.apk",
-  "notes": "Фото открывается на весь экран без значков; «Спрятать» прямо из просмотра; секретная зона всегда спрашивает отпечаток или пароль"
+  "versionCode": 106,
+  "versionName": "0.45.0",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.45.0.apk",
+  "notes": "Галерея: новая вкладка «Документы» — разделы для паспорта, СНИЛС, ИНН и других, отдельно для каждого человека"
 }
