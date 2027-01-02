@@ -1,6 +1,6 @@
 {
-  "versionCode": 108,
-  "versionName": "0.46.0",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.46.0.apk",
-  "notes": "Автоответчик: приветствие вашим голосом, сообщения с большой кнопкой, можно слушать прямо во время звонка и взять трубку"
+  "versionCode": 109,
+  "versionName": "0.46.1",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.46.1.apk",
+  "notes": "Автоответчик: проверка, слышно ли приветствие, с выбором способа; кнопки удаления сообщений"
 }
