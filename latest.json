@@ -1,6 +1,6 @@
 {
-  "versionCode": 104,
-  "versionName": "0.44.0",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.44.0.apk",
-  "notes": "Галерея: секретная зона под отпечатком, паролем или графическим ключом; «Выбрать день» только там, где больше одного снимка"
+  "versionCode": 105,
+  "versionName": "0.44.1",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.44.1.apk",
+  "notes": "Фото открывается на весь экран без значков; «Спрятать» прямо из просмотра; секретная зона всегда спрашивает отпечаток или пароль"
 }
