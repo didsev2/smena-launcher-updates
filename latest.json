@@ -1,6 +1,6 @@
 {
-  "versionCode": 107,
-  "versionName": "0.45.1",
-  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.45.1.apk",
-  "notes": "Прятать фото в секретную зону можно без отпечатка; запись звонков сама обновляется вместе с лаунчером"
+  "versionCode": 108,
+  "versionName": "0.46.0",
+  "apk": "https://raw.githubusercontent.com/didsev2/smena-launcher-updates/main/apk/SmenaLauncher-0.46.0.apk",
+  "notes": "Автоответчик: приветствие вашим голосом, сообщения с большой кнопкой, можно слушать прямо во время звонка и взять трубку"
 }
